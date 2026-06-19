@@ -2,6 +2,36 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.1.
 
+## OpenAI setup
+
+Copy `.env.example` to `.env`, then fill in your key:
+
+```bash
+copy .env.example .env
+```
+
+Set `OPENAI_API_KEY` inside `.env`.
+For a free OpenRouter setup, use `OPENAI_MODEL=google/gemma-4-31b-it:free`.
+If you want another fixed model, you can still set `OPENAI_MODEL` to a concrete slug.
+
+The backend loads `.env` automatically when you run `npm run api`.
+
+## Run locally
+
+Start the API server:
+
+```bash
+npm run api
+```
+
+Start Angular in another terminal:
+
+```bash
+npm start
+```
+
+The app sends `/api/generate-form` through the Angular proxy to the local server.
+
 ## Development server
 
 To start a local development server, run:
